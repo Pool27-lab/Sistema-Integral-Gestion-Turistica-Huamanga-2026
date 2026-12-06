@@ -1,0 +1,269 @@
+﻿:root {
+  --turismo-navy: #102b46;
+  --turismo-blue: #183e5d;
+  --turismo-gold: #d6ad60;
+  --turismo-gold-light: #f0d9a5;
+  --turismo-background: #f6f7f9;
+  --turismo-text: #243447;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 90px;
+}
+
+body {
+  margin: 0;
+  color: var(--turismo-text);
+  background: white;
+  font-family: Inter, sans-serif;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+header {
+  background: rgba(12, 37, 60, 0.97) !important;
+  backdrop-filter: blur(14px);
+  border-bottom: 1px solid rgba(214, 173, 96, 0.25);
+}
+
+header > div {
+  max-width: 1380px !important;
+  min-height: 76px;
+  padding: 12px 30px !important;
+}
+
+header nav a {
+  position: relative;
+  padding: 10px 0;
+  color: #f4f6f8;
+  font-weight: 500;
+  transition: color .25s ease;
+}
+
+header nav a:hover {
+  color: var(--turismo-gold-light) !important;
+}
+
+header nav a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 2px;
+  width: 0;
+  height: 2px;
+  background: var(--turismo-gold);
+  transition: width .25s ease;
+}
+
+header nav a:hover::after {
+  width: 100%;
+}
+
+header a[href="/login"] {
+  background: var(--turismo-gold) !important;
+  border: 1px solid var(--turismo-gold);
+  transition: all .25s ease;
+}
+
+header a[href="/login"]:hover {
+  background: white !important;
+  transform: translateY(-2px);
+}
+
+#inicio {
+  min-height: 650px !important;
+  display: flex;
+  align-items: center;
+  background-position: center 48% !important;
+  background-size: cover !important;
+  position: relative;
+  overflow: hidden;
+}
+
+#inicio > div {
+  max-width: 1380px !important;
+  padding: 120px 40px 145px !important;
+}
+
+#inicio h2 {
+  max-width: 850px;
+  font-size: clamp(2.8rem, 5.5vw, 5.2rem) !important;
+  line-height: 1.08 !important;
+  letter-spacing: -2px;
+  text-wrap: balance;
+}
+
+#inicio p {
+  max-width: 650px !important;
+  font-size: 1.15rem !important;
+  line-height: 1.8 !important;
+}
+
+#inicio a {
+  box-shadow: 0 10px 30px rgba(0, 0, 0, .18);
+  transition: transform .25s ease, background .25s ease;
+}
+
+#inicio a:hover {
+  transform: translateY(-4px);
+}
+
+main > section:nth-of-type(2) {
+  max-width: 1050px !important;
+  margin-top: -65px !important;
+  position: relative;
+  z-index: 5;
+}
+
+main > section:nth-of-type(2) > div {
+  padding: 18px !important;
+  border: 1px solid #e9edf1;
+  border-radius: 22px !important;
+  box-shadow: 0 18px 55px rgba(16, 43, 70, .16) !important;
+}
+
+main > section:nth-of-type(2) input {
+  min-height: 52px;
+  font-size: 1rem;
+}
+
+main > section:nth-of-type(2) button {
+  min-height: 52px;
+  border-radius: 13px;
+  transition: background .25s ease, transform .25s ease;
+}
+
+main > section:nth-of-type(2) button:hover {
+  transform: translateY(-2px);
+}
+
+#atractivos,
+#servicios,
+#servicios-turisticos,
+#rutas,
+#eventos {
+  padding-top: 100px !important;
+  padding-bottom: 100px !important;
+  scroll-margin-top: 85px;
+}
+
+#atractivos h2,
+#servicios h2,
+#servicios-turisticos h2,
+#rutas h2,
+#eventos h2 {
+  letter-spacing: -1px;
+  line-height: 1.2;
+}
+
+#atractivos > div,
+#servicios > div,
+#servicios-turisticos > div,
+#rutas > div {
+  max-width: 1380px !important;
+}
+
+#atractivos .group,
+#servicios .group,
+#servicios-turisticos .group {
+  border: 1px solid #e9edf1;
+  border-radius: 20px !important;
+  overflow: hidden;
+  box-shadow: 0 8px 28px rgba(16, 43, 70, .07) !important;
+  transition: transform .3s ease, box-shadow .3s ease;
+}
+
+#atractivos .group:hover,
+#servicios .group:hover,
+#servicios-turisticos .group:hover {
+  transform: translateY(-7px);
+  box-shadow: 0 18px 40px rgba(16, 43, 70, .14) !important;
+}
+
+#atractivos .group img,
+#servicios .group img,
+#servicios-turisticos .group img {
+  transition: transform .6s ease;
+}
+
+#atractivos .group:hover img,
+#servicios .group:hover img,
+#servicios-turisticos .group:hover img {
+  transform: scale(1.06);
+}
+
+#servicios,
+#rutas {
+  background: var(--turismo-background) !important;
+}
+
+#eventos {
+  background: var(--turismo-navy) !important;
+  color: white;
+}
+
+#eventos h2,
+#eventos p {
+  color: white;
+}
+
+#eventos .text-red-600 {
+  color: #ffd5d5 !important;
+}
+
+footer {
+  background: #091e31 !important;
+  color: #e7edf3;
+}
+
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+@media (max-width: 768px) {
+  header > div {
+    min-height: 66px;
+    padding: 12px 18px !important;
+  }
+
+  #inicio {
+    min-height: 570px !important;
+    background-position: center !important;
+  }
+
+  #inicio > div {
+    padding: 95px 24px 115px !important;
+  }
+
+  #inicio h2 {
+    font-size: clamp(2.5rem, 11vw, 3.8rem) !important;
+    letter-spacing: -1.5px;
+  }
+
+  #inicio p {
+    font-size: 1rem !important;
+  }
+
+  main > section:nth-of-type(2) {
+    margin-top: -48px !important;
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+
+  #atractivos,
+  #servicios,
+  #servicios-turisticos,
+  #rutas,
+  #eventos {
+    padding-top: 70px !important;
+    padding-bottom: 70px !important;
+  }
+}
